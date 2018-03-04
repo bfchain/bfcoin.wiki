@@ -183,30 +183,31 @@ The BFchain can also provide general services such as smart rental contracts, co
 The payBF platform provides a smooth experience to apply the power of blockchain technology globally. By joining payBF’s global network, customers can verify copyrights for their original products and take advantage of anti-counterfeit technology solutions instantly, reliably and cost-effectively.  The BFteam has also invented industry-leading advanced products and core technologies with international patents, such as the highly secure digital currency wallet, BFwallet.
 
 <br/><br/>
-## 8 Summary
+## Summary
 <br/>
 BFchain is an Encrypted Application Oriented Digital Currency Ecosystem that rewards network participants with BFtokens. Inherited all the benefits from blockchain 1.0 and 2.0, BFchain comes with the unique distributed LAN ID system that makes the system more application oriented, secure, and efficient.  BFchain supports smart contracts, BFtoken, side chains and other advanced security mechanisms. BF team welcomes the involvement of those who are interested and reserves a reward program for future partners who join and make special contributions.
 
 <br/><br/>
-## 9 References
+## References
 <br/>
 
-[https://github.com/ethereum/wiki/wiki/Patricia-Tree] https://github.com/ethereum/wiki/wiki/Patricia-Tree
-<br/>
-
-[https://blog.ethereum.org/2015/11/15/merkling-in-ethereum] https://blog.ethereum.org/2015/11/15/merkling-in-ethereum/
-<br/>
-
-[https://github.com/ethereum/wiki/wiki/White-Paper] https://github.com/ethereum/wiki/wiki/White-Paper
+[Patricia Tree https://github.com/ethereum/wiki/wiki/Patricia-Tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
 <br/>
 
-[http://blog.csdn.net/zslomo/article/details/53434883] http://blog.csdn.net/zslomo/article/details/53434883
+[Merkling in Ethereum https://blog.ethereum.org/2015/11/15/merkling-in-ethereum](https://blog.ethereum.org/2015/11/15/merkling-in-ethereum/)
 
 <br/>
 
-[https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html] https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html
+[Ethereum Whitepaper https://github.com/ethereum/wiki/wiki/White-Paper](https://github.com/ethereum/wiki/wiki/White-Paper)
 
+<br/>
+
+[Merkle Patricia Tree (MPT) http://blog.csdn.net/zslomo/article/details/53434883](http://blog.csdn.net/zslomo/article/details/53434883)
+
+<br/>
+
+[Introduction to Smart Contracts  https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html](https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html)
 <br/>
 
 
