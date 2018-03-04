@@ -106,6 +106,9 @@ NAS clients and peer nodes of the P2P network share information with each other.
 
 Most of the current cloud computing power in the market simply involves miners or mines renting their own computing power. In fact, the buyer is not a miner, but a consumer, who is incentivized by potential returns from digital currencies such as Bitcoin, Ether, and BFcoin.  BF BlockNAS is well designed with the hardware and software to support Cloud CPU mining and make full use of surplus network resources.
 
+### 6 Solution & Business Focus 
 
+<br>
+When BFchain was originally launched, the team had several goals in mind based upon past experiences developing blockchain solutions.  BFchain is developed in three levels: the infrastructure network, intermediate protocol, and application services. With the further optimization and evolution of the infrastructure network and the intermediate protocol layer, there are more and more innovative technologies and scalable applications can be adopted into this application oriented ecosystem. 
 
 
