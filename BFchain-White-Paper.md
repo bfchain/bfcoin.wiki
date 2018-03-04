@@ -59,19 +59,19 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 
 <br>
 "difficulty": "0×400", binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.
-<br>
-<br>
-**1.3 BFcoin's Unit of Measurement**
-<br>
-BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
-1 Jiang = 1012 Feng<br>
-1 Lei = 1015 Feng<br>
-1 BFcoin = 1018 Feng<br>
+<br/><br/>
 
-<br>
-<br>
+**1.3 BFcoin's Unit of Measurement**
+<br/>
+BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
+1 Jiang  = 1012 Feng<br/>
+1 Lei    = 1015 Feng<br/>
+1 BFcoin = 1018 Feng<br/>
+
+<br/><br/>
+
 **1.4 BFcoin's Distribution**
-<br>
+<br/>
 BFcoin has a total circulation of 300 million, of which 30% are for original development teams, 40% are for mining activities, 10% are for incentives, and 20% are reserved for future participation and collaborators who contribute to the program.<br>
 
 ![](https://github.com/wengerwu/BFblockchain/blob/master/bfcoin.png)
