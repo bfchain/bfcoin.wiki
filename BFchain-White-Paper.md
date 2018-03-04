@@ -37,9 +37,9 @@ Here are some application scenarios that can bring in reward:
 1. Reward the original author through the cloud copyright block node with BFtoken, after verifying the original record and creating the encrypted private key. 
 2. Reward the original author through the cloud streaming media block node with BFtoken, after verifying the original product and creating the encrypted private key. 
 3. Reward the value creators through the GPS block game node with BFtoken, after verifying the movements or operations in the games.
-4. Other Incentive Programs that can be applied to other platforms, such as Community Welfare Platforms, Social Platforms, and Copyright Platforms
+4. Other Incentive Programs that can be applied to other platforms, such as Community Welfare Platforms, Social Platforms, and Copyright Platforms <br/>
 
-<br>
+
 ## Technique Specification
 ### 1. BFcoin
 **1.1. Algorithms**
