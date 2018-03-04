@@ -190,23 +190,23 @@ BFchain is an Encrypted Application Oriented Digital Currency Ecosystem that rew
 <br/><br/>
 ## 9 References
 <br/>
-[https://github.com/ethereum/wiki/wiki/Patricia-Tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
-<br>
+[https://github.com/ethereum/wiki/wiki/Patricia-Tree] https://github.com/ethereum/wiki/wiki/Patricia-Tree
+<br/>
 
-[https://blog.ethereum.org/2015/11/15/merkling-in-ethereum](https://blog.ethereum.org/2015/11/15/merkling-in-ethereum/)
-<br>
-<br>
+[https://blog.ethereum.org/2015/11/15/merkling-in-ethereum] https://blog.ethereum.org/2015/11/15/merkling-in-ethereum/
+<br/>
 
-[https://github.com/ethereum/wiki/wiki/White-Paper](https://github.com/ethereum/wiki/wiki/White-Paper)
+[https://github.com/ethereum/wiki/wiki/White-Paper] https://github.com/ethereum/wiki/wiki/White-Paper
 
-<br>
+<br/>
 
-[http://blog.csdn.net/zslomo/article/details/53434883](http://blog.csdn.net/zslomo/article/details/53434883)
+[http://blog.csdn.net/zslomo/article/details/53434883] http://blog.csdn.net/zslomo/article/details/53434883
 
-<br>
+<br/>
 
-[https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html](https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html)
-<br>
+[https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html] https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html
+
+<br/>
 
 
