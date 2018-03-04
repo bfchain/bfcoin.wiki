@@ -5,3 +5,11 @@ The ID generated in BFchain is a globally unique identifier. It ultimately comes
 As long as BFtoken owner's signature matches his private key, the BFtoken owner is authorized for service. Once we apply a valid IP obfuscation system, the BFtoken network can be completely anonymous, leading to improvement of  the security of the system.
 
 BFtoken ID uses Public Key Infrastructure (PKI) and X.509 (commonly known as PKIX). An X.509 certificate contains a public key and BFtoken ID, and is signed by BFchain Root Certificate Authority. When a certificate is signed and validated, user who holds that certificate can rely on the public key it contains to establish secure communications and validate documents digitally signed by the corresponding BFtoken private key. The encryption solution is a public-key cryptosystem. For BFtoken ID authentication process, the X.509 standard public key encryption system provides a digital signature. The user can then generate information fingerprinting. The user encrypts the digest with the private key to form a signature. The recipient decrypts the signature with the sender's public key and compares it with the received message.
+<br>
+## Exchange Rate for BFcoin to BFtoken
+
+Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may apply candy plans and handling fee later. Here, y is for Year, IR(y) is for US Annual Inflation Rate, INT is for Integer Rounding Function. 
+a) y < 2018, f(y) = 0 ;
+b) y >=2018 && y <2022, f(y) = 100;
+c) y >=2022, f(y) = ( 1 + IR(y-1) ) * f(y-1); 
+#BFtoken = INT ( # BFcoin * f(y) );
