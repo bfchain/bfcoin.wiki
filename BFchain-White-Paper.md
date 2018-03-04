@@ -58,13 +58,13 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 "difficulty": "0×400", binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.<br>
 
 **1.3 BFcoin’s Unit of Measurement**
-
 <br>
 BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
 1 Jiang   = 1012 Feng<br>
 1 Lei       = 1015 Feng<br>
 1 BFcoin = 1018 Feng<br>
 
+<br>
 **1.4 BFcoin’s Distribution**
 <br>
 BFcoin has a total circulation of 300 million, of which 30% are for original development teams, 40% are for mining activities, 10% are for incentives, and 20% are reserved for future participation and collaborators who contribute to the program.<br>
@@ -81,7 +81,6 @@ As long as BFtoken owner's signature matches his private key, the BFtoken owner 
 <br>
 BFtoken ID uses Public Key Infrastructure (PKI) and X.509 (commonly known as PKIX). An X.509 certificate contains a public key and BFtoken ID, and is signed by BFchain Root Certificate Authority. When a certificate is signed and validated, user who holds that certificate can rely on the public key it contains to establish secure communications and validate documents digitally signed by the corresponding BFtoken private key. The encryption solution is a public-key cryptosystem. For BFtoken ID authentication process, the X.509 standard public key encryption system provides a digital signature. The user can then generate information fingerprinting. The user encrypts the digest with the private key to form a signature. The recipient decrypts the signature with the sender's public key and compares it with the received message.
 <br>
-
 **2.2 BFtoken for Applications**
 <br>
 BFchain comes with the unique distributed LAN ID System for BFtoken. BFtoken, which acts as the tokens for all BF application platform, circulates within the system for all applications, such as Cloud Copyright Block, Anti-counterfeit Block, Streaming Block, GPS Game Block, and Monetary Exchange Block.<br>
@@ -89,12 +88,12 @@ BFchain comes with the unique distributed LAN ID System for BFtoken. BFtoken, wh
 <br>
 Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may apply candy plans and handling fee later. Here, y is for Year, IR(y) is for US Annual Inflation Rate, INT is for Integer Rounding Function.
 <br>
-
->a) y < 2018,  f(y) = 0 ;<br>
+a) y < 2018,  f(y) = 0 ;<br>
 b) y >=2018 && y <2022,  f(y) = 100;<br>
 c) y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
   #BFtoken = INT ( # BFcoin  *  f(y)  );  
 
+<br><br>
 ### 4  Privacy and Security<br>
 Privacy and security are the biggest considerations for the BFchain. How can we protect the privacy in BFchain? The privacy of traditional currency transactions is that the identity of the traders and the identity of other parties can be kept confidential from each other. Because these transactions are isolated from the public, the transactions are also kept confidential from the public too. <br>
 
@@ -108,98 +107,75 @@ Privacy of the digital currency world has special characteristics:  identities o
 <br>
 BFchain uses Zero-Knowledge Proof to address the issue of privacy and publicity.  For zero-knowledge proofs of knowledge, the protocol must necessarily require interactive input from the verifier, usually in the form of a challenge or challenges such that the responses from the prover will convince the verifier if and only if the statement is true. This is clearly the case, since otherwise the verifier could record the execution of the protocol and replay it to someone else: if this were accepted by the new party as proof that the replaying party knows the secret information, then the new party's acceptance is either justified—the replayer does know the secret information—which means that the protocol leaks knowledge and is not zero-knowledge, or it is spurious—i.e. leads to a party accepting someone's proof of knowledge who does not actually possess it. In cryptography, a zero-knowledge proof is a method in which one party can prove to another party that they know a value without conveying any information apart from the fact that they know the value. Another way of understanding this would be: Interactive zero-knowledge proofs require interaction between the individual or computer system proving their knowledge and the individual validating the proof. No matter if this equation is encrypted or not, if everyone can see  this equation is true, then this is zero-knowledge proof. There is no need to do any data processes in order to pass the verification.
 <br>
+<br>
 ### 5. BFwallet & BlockNAS
 <br>
-
 **5.1 BFwallet  - Could be the most secure digital currency wallet in the world**
-
-
 <br>
 BFwallet provides a more effective alternative to current security measures. The entire equipment system includes hardware and software packages and a hot and cold wallet system. It connects to any computer with an adapter and a digital hard-key, and embeds a secure OLED display to double-check and confirm each transaction with a single tap on its buttons. The advanced version will come with finger scanning verification. BFwallet uses hierarchical deterministic design so that both hot and cold sides can generate public key / private key pairs to improve the system security and fast dock when connected. BFwallet comes with perfect hardware technology solutions, software solutions, and advanced crypto algorithm solutions. It has registered global patents and could be the world's most secure digital currency wallet.
 <br>
 <br>
-
 **5.2 BF BlockNAS**
-
 <br>
 BlockNAS (Block with Network Attached Storage) is a decentralized dedicated Network data storage server. It integrates NAS and P2P through ​​cloud service and block nodes. The NAS consists of multiple nodes in a relatively integrated P2P block that consolidates nodes on the cloud server into client blocks. 
-
+<br>
 NAS clients and peer nodes of the P2P network share information with each other. Moreover, the client node can use the P2P network to provide content resources to other nodes, and also acts as a server to provide computing bandwidth for the network. NAS reduces the burden through the client’s participation. NAS server as a super node in a P2P network can also provide P2P network with closer (logical / physical) network resources. This near-way access to resources ensures access to resources and thus improves overall system performance. Moreover, the management of nodes through PoW and PoS proves that the added nodes can gain operational benefits and make the transaction more transparent and fair. The integration of blockchain payments has made it possible for the secure and efficient currency exchange platform.
-
+<br>
 Most of the current cloud computing power in the market simply involves miners or mines renting their own computing power. In fact, the buyer is not a miner, but a consumer, who is incentivized by potential returns from digital currencies such as Bitcoin, Ether, and BFcoin.  BF BlockNAS is well designed with the hardware and software to support Cloud CPU mining and make full use of surplus network resources.
-
+<br>
 ### 6 Solution & Business Focus 
 
 <br>
 When BFchain was originally launched, the team had several goals in mind based upon past experiences developing blockchain solutions.  BFchain is developed in three levels: the infrastructure network, intermediate protocol, and application services. With the further optimization and evolution of the infrastructure network and the intermediate protocol layer, there are more and more innovative technologies and scalable applications can be adopted into this application oriented ecosystem. 
 <br>
-
 **6.1 BFchain for Copyright Protection : The Next Generation Copyright and Anti-Counterfeit Application**
-
 <br>
-
+<br>
 **6.1.1 Principle**
-<br>
 <br>
 BFtoken Identity uses Public Key Infrastructure (PKI) and X.509 (commonly known as PKIX). The X.509 standard and public key encryption system provides a digital signature solution; the customer may generate the fingerprint of the information that extends to the cloud's copyright blockchain. The original work is reflected in the uniqueness of the public key; the customer’s signed address is encrypted and stored into the related private key. We also incorporate other anti-counterfeit technologies, thus making the BFchain more secure and efficient. 
 <br>
-
-
+<br>
 **6.1.2 Original Verification Application Scenario**
-
 <br>
-
 The author of the article can publish the original works on the BF article publishing platform. After authentication process, the public key and private key are generated. The public key is recorded by BFchain as the unique identifier. The private key is kept by the author. The system gives anyone the power to gain and sell BFtokens, which are tokens distributed by “upvote” and “like”-based algorithms and can be integrated with websites to align incentives and spur growth, while websites are empowered to adopt sustainable, currency-centric revenue models. The system will do the registration and confirmation on the blockchain ecosystem - BFchain. The system tokenizes the work, and eventually rewards the customer with BFtokens. We enable publishers to create tokens that help to monetize content and grow communities.The workflow and timestamps of all digital currencies, such as Bitcoin, Ether, and BFcoin, etc., are permanently recorded in the distributed BFchain seamlessly. If the BFchain publishing platform discovers that work is not original, we will notify the original owner and reserve the legal rights to impose penalties on his/her user account.
-
 <br>
-
+<br>
 **6.1.3 Anti-counterfeit Application Scenario**
-
 <br>
-
 The decentralized nature of BFchain determines the openness and equalness of the nodes that maintain data. With the 51% attack theory, the signature generated after private key and public key pair verification and the time-stamping information added to the BFchain will be permanently recorded, and a single node will not be able to modify the data. Genuine providers can register with the BF platform and generate the public and private key after the authentication process. The system quickly registers and certifies the product within BFchain. Consumer can query the the product information in BFchain via BFbrowser. If counterfeit goods are found, the BF platform immediately notify the original owner for further actions.
 
 <br>
-
+<br>
 **6.2 Cloud Media Application Scenario**
-
 <br>
-
 The cloud streaming media blockchain application enables creators and users to access and share video content. The creators upload the original videos to the BF cloud disk, and the system generates the public and private key after the authentication process. Then, the system registers the content in the Cloud Streaming Media Chain, then tokenizes the content and records the time stamp information. Users can use BFcoin or other digital currencies to motivate and reward the video owner. BFchain records the authenticity of the content ownership. As a result, both content providers and users can reduce cost and have better services.
-
 <br>
-
+<br>
 **6.3  WagwagDogChain Gaming Scenario**
-
 <br>
-
 The BF team is developing a global blockchain online game - the Encrypted Wagwagdog Game (BFdog). The game comes with many scalability features, combined with BFchain elements(BFcoin, BFtoken, smart contract) and the GPS and AI solutions. The game platform accepts different currencies and other digital currencies for exchange purposes.
 
 <br>
-
-**6.4  Community Welfare Platform Scenario**
-
 <br>
-
+**6.4  Community Welfare Platform Scenario**
+<br>
 The BFchain can also provide general services such as smart rental contracts, community activities, and targeted donations for any community welfare platform. For example: BFchain can help students’ social platform for old textbooks sales. It also allows the system to tokenize each item with the advanced smart contract. Users can be rewarded with BFtoken if desired.
-
+<br><br>
 ### 7 About BF Team
 <br>
-
 The payBF platform provides a smooth experience to apply the power of blockchain technology globally. By joining payBF’s global network, customers can verify copyrights for their original products and take advantage of anti-counterfeit technology solutions instantly, reliably and cost-effectively.  The BFteam has also invented industry-leading advanced products and core technologies with international patents, such as the highly secure digital currency wallet, BFwallet.
 
 <br>
-
+<br>
 ### 8 Summary
 <br>
-
 BFchain is an Encrypted Application Oriented Digital Currency Ecosystem that rewards network participants with BFtokens. Inherited all the benefits from blockchain 1.0 and 2.0, BFchain comes with the unique distributed LAN ID system that makes the system more application oriented, secure, and efficient.  BFchain supports smart contracts, BFtoken, side chains and other advanced security mechanisms. BF team welcomes the involvement of those who are interested and reserves a reward program for future partners who join and make special contributions.
 
 <br>
-
+<br>
 ### 9 References
 <br>
-
 [https://github.com/ethereum/wiki/wiki/Patricia-Tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
 <br>
