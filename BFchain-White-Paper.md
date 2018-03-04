@@ -78,6 +78,9 @@ c) y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
 Privacy and security are the biggest considerations for the BFchain. How can we protect the privacy in BFchain? The privacy of traditional currency transactions is that the identity of the traders and the identity of other parties can be kept confidential from each other. Because these transactions are isolated from the public, the transactions are also kept confidential from the public too. <br>
 
 ![](https://github.com/wengerwu/BFblockchain/blob/master/p2.png)
-
+<br>
+Privacy of the digital currency world has special characteristics:  identities of the traders are separate and secretive, but the transactions are open to the public.
+<br>
+![](https://github.com/wengerwu/BFblockchain/blob/master/p1.png)
 
 
