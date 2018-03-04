@@ -49,8 +49,8 @@ b. BF EVM is the operating environment for BF Smart contract. It is completely i
 c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implementation does not verify everything, but instead relies on either connecting to a trusted node, or puts its faith in high difficulty as a proxy for proof of validity.  This is the traditional Merkle Tree which trie has only one node. While Ethereum is using Merkle Patricia Tree (MPT) that the root node becomes a cryptographic fingerprint of the entire data structure and defines three different node types ( branch, leaf, and extension).  The BFchain also uses a Merkle Patricia Tree’s cryptographic authentication data structure with a block header, a list of transactions, and a list of uncle blocks. The block header has the hash root of the transaction which is used to check the transactions list. The transactions that are transmitted on the p2p network are a list that is assembled into trie to compute the root hash. This data structure is not necessary except for the check blocks. It can be technically negligible once the block has been validated correctly.  This means that the transaction list is stored locally as a trie and is serialized into a list when sending to the client. The client reconstructs the transaction list trie tree to verify the root hash after receiving the transaction list.  We use RLP (Recursive length prefix encoding, recursive length prefix encoding) to encode all trie entries. Thus BFcoin becomes a globally decentralized distributed application and ledger system.
 <br>
 <br>
-**1.2 BFcoin’s Mining Design**
-<br>
+**1.2 BFcoin Mining Design** <br/>
+
 > {
 >     
 >     "difficulty": "0×400",
@@ -64,9 +64,9 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 **1.3 BFcoin's Unit of Measurement**
 <br>
 BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
-1 Jiang   = 1012 Feng<br>
-1 Lei     = 1015 Feng<br>
-1 BFcoin  = 1018 Feng<br>
+1 Jiang = 1012 Feng<br>
+1 Lei = 1015 Feng<br>
+1 BFcoin = 1018 Feng<br>
 
 <br>
 <br>
