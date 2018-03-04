@@ -62,8 +62,8 @@ Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may
 <br>
 
 >a) y < 2018,  f(y) = 0 ;<br>
-b)y >=2018 && y <2022,  f(y) = 100;<br>
-c)y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
+b) y >=2018 && y <2022,  f(y) = 100;<br>
+c) y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
   #BFtoken = INT ( # BFcoin  *  f(y)  );  
 
 
