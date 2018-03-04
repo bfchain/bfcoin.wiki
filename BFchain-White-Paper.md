@@ -38,5 +38,7 @@ BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
 1 Jiang   = 1012 Feng<br>
 1 Lei       = 1015 Feng<br>
 1 BFcoin = 1018 Feng<br>
+**1.4 BFcoin’s Distribution**
+BFcoin has a total circulation of 300 million, of which 30% are for original development teams, 40% are for mining activities, 10% are for incentives, and 20% are reserved for future participation and collaborators who contribute to the program.
 
 
