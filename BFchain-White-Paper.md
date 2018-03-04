@@ -64,9 +64,9 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 **1.3 BFcoin's Unit of Measurement**
 <br/>
 BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
-1 Jiang  = 1012 Feng<br/>
-1 Lei    = 1015 Feng<br/>
-1 BFcoin = 1018 Feng<br/>
+1 Jiang  = 10^12 Feng<br/>
+1 Lei    = 10^15 Feng<br/>
+1 BFcoin = 10^18 Feng<br/>
 
 <br/><br/>
 
