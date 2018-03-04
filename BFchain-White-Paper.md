@@ -209,6 +209,9 @@ BFchain is an Encrypted Application Oriented Digital Currency Ecosystem that rew
 <br/>
 
 [Introduction to Smart Contracts  https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html](https://solidity.readthedocs.io/en/latest/introduction-to-smart-contracts.html)
+
 <br/>
 
+
+[Corda: A distributed ledger  https://docs.corda.net/_static/corda-technical-whitepaper.pdf](https://docs.corda.net/_static/corda-technical-whitepaper.pdf)
 
