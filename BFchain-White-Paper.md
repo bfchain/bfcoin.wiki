@@ -25,12 +25,12 @@ a. compared to Bitcoin’s C++ and stack scripts, Ethereum’s Solidity and Java
 b. BF EVM is the operating environment for BF Smart contract. It is completely isolated, meaning that code running inside the EVM does not have access to the network, file system, or other processes. Even smart contracts have  limited contact with other smart contracts. In order to make BFcoin more popular, the BF web browser is already in development and testing. After the success of the R & D test, the browser will be open sourced.<br>
 c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implementation does not verify everything, but instead relies on either connecting to a trusted node, or puts its faith in high difficulty as a proxy for proof of validity.  This is the traditional Merkle Tree which trie has only one node. While Ethereum is using Merkle Patricia Tree (MPT) that the root node becomes a cryptographic fingerprint of the entire data structure and defines three different node types ( branch, leaf, and extension).  The BFchain also uses a Merkle Patricia Tree’s cryptographic authentication data structure with a block header, a list of transactions, and a list of uncle blocks. The block header has the hash root of the transaction which is used to check the transactions list. The transactions that are transmitted on the p2p network are a list that is assembled into trie to compute the root hash. This data structure is not necessary except for the check blocks. It can be technically negligible once the block has been validated correctly.  This means that the transaction list is stored locally as a trie and is serialized into a list when sending to the client. The client reconstructs the transaction list trie tree to verify the root hash after receiving the transaction list.  We use RLP (Recursive length prefix encoding, recursive length prefix encoding) to encode all trie entries. Thus BFcoin becomes a globally decentralized distributed application and ledger system.<br>
 **1.2 BFcoin’s Mining Design**<br>
-`{
-    
-    "difficulty": "0×400",
-    
-}
-`
+> {
+>     
+>     "difficulty": "0×400",
+>     
+> }
+
 <br>
 "difficulty": "0×400", binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.<br>
 **1.3 BFcoin’s Unit of Measurement**<br>
