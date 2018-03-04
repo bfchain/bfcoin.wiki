@@ -20,8 +20,8 @@ Table of Contents
       * [5. BFwallet & BlockNAS](#5-bfwallet--blocknas)
       * [6 Solution & Business Focus](#6-solution--business-focus)
       * [7 About BF Team](#7-about-bf-team)
-      * [8 Summary](#8-summary)
-      * [9 References](#9-references)
+    * [Summary](#summary)
+    * [References](#references)
 <br>
 
 ## Design Philosophy
@@ -176,13 +176,13 @@ The payBF platform provides a smooth experience to apply the power of blockchain
 
 <br>
 <br>
-### 8 Summary
+## Summary
 <br>
 BFchain is an Encrypted Application Oriented Digital Currency Ecosystem that rewards network participants with BFtokens. Inherited all the benefits from blockchain 1.0 and 2.0, BFchain comes with the unique distributed LAN ID system that makes the system more application oriented, secure, and efficient.  BFchain supports smart contracts, BFtoken, side chains and other advanced security mechanisms. BF team welcomes the involvement of those who are interested and reserves a reward program for future partners who join and make special contributions.
 
 <br>
 <br>
-### 9 References
+## References
 <br>
 [https://github.com/ethereum/wiki/wiki/Patricia-Tree](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
