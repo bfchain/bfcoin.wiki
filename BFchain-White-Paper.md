@@ -64,7 +64,7 @@ BFtoken ID uses Public Key Infrastructure (PKI) and X.509 (commonly known as PKI
 **2.2 BFtoken for Applications**
 <br>
 BFchain comes with the unique distributed LAN ID System for BFtoken. BFtoken, which acts as the tokens for all BF application platform, circulates within the system for all applications, such as Cloud Copyright Block, Anti-counterfeit Block, Streaming Block, GPS Game Block, and Monetary Exchange Block.<br>
-**3. Exchange Rate for BFcoin to BFtoken **
+### 3. Exchange Rate for BFcoin to BFtoken 
 <br>
 Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may apply candy plans and handling fee later. Here, y is for Year, IR(y) is for US Annual Inflation Rate, INT is for Integer Rounding Function.
 <br>
@@ -73,6 +73,9 @@ Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may
 b) y >=2018 && y <2022,  f(y) = 100;<br>
 c) y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
   #BFtoken = INT ( # BFcoin  *  f(y)  );  
+
+### 4  Privacy and Security<br>
+Privacy and security are the biggest considerations for the BFchain. How can we protect the privacy in BFchain? The privacy of traditional currency transactions is that the identity of the traders and the identity of other parties can be kept confidential from each other. Because these transactions are isolated from the public, the transactions are also kept confidential from the public too. <br>
 
 
 
