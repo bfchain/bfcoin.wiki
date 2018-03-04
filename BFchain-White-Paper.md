@@ -9,19 +9,19 @@ Table of Contents
 =================
 
 
-   * [background](#Background)
-   * [Design Philosophy](#Design-Philosophy)
-   * [About BF Platform](#About-BF-Platform)
-   * [Technique Specification](#Technique-Specification)
-      * [1. BFcoin](#1.-bfcoin)
-      * [2. BFtoken](#2.-BFtoken)
-      * [3. Exchange Rate for BFcoin to BFtoken](#3.-Exchange-Rate-for-BFcoin-to-BFtoken)
-      * [4 Privacy and Security](#4-Privacy-and-Security)
-      * [5. BFwallet & BlockNAS](#5.-BFwallet-&-BlockNAS)
-      * [6 Solution & Business Focus](#6-Solution-&-Business-Focus)
-      * [7 About BF Team](#7-About-BF-Team)
-      * [8 Summary](#8-Summary)
-      * [9 Referral](#9-Referral)
+   * [Background](#background)
+   * [Design Philosophy](#design-philosophy)
+   * [About BF Platform](#about-bf-platform)
+   * [Technique Specification](#technique-specification)
+      * [1. BFcoin](#1-bfcoin)
+      * [2. BFtoken](#2-bftoken)
+      * [3. Exchange Rate for BFcoin to BFtoken](#3-exchange-rate-for-bfcoin-to-bftoken)
+      * [4 Privacy and Security](#4--privacy-and-security)
+      * [5. BFwallet & BlockNAS](#5-bfwallet--blocknas)
+      * [6 Solution & Business Focus](#6-solution--business-focus)
+      * [7 About BF Team](#7-about-bf-team)
+      * [8 Summary](#8-summary)
+      * [9 Referral](#9-referral)
 <br>
 
 ## Design Philosophy
