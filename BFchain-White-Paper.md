@@ -95,6 +95,16 @@ BFchain uses Zero-Knowledge Proof to address the issue of privacy and publicity.
 
 <br>
 BFwallet provides a more effective alternative to current security measures. The entire equipment system includes hardware and software packages and a hot and cold wallet system. It connects to any computer with an adapter and a digital hard-key, and embeds a secure OLED display to double-check and confirm each transaction with a single tap on its buttons. The advanced version will come with finger scanning verification. BFwallet uses hierarchical deterministic design so that both hot and cold sides can generate public key / private key pairs to improve the system security and fast dock when connected. BFwallet comes with perfect hardware technology solutions, software solutions, and advanced crypto algorithm solutions. It has registered global patents and could be the world's most secure digital currency wallet.
+<br>
+
+**5.2 BF BlockNAS**
+
+<br>
+BlockNAS (Block with Network Attached Storage) is a decentralized dedicated Network data storage server. It integrates NAS and P2P through ​​cloud service and block nodes. The NAS consists of multiple nodes in a relatively integrated P2P block that consolidates nodes on the cloud server into client blocks. 
+
+NAS clients and peer nodes of the P2P network share information with each other. Moreover, the client node can use the P2P network to provide content resources to other nodes, and also acts as a server to provide computing bandwidth for the network. NAS reduces the burden through the client’s participation. NAS server as a super node in a P2P network can also provide P2P network with closer (logical / physical) network resources. This near-way access to resources ensures access to resources and thus improves overall system performance. Moreover, the management of nodes through PoW and PoS proves that the added nodes can gain operational benefits and make the transaction more transparent and fair. The integration of blockchain payments has made it possible for the secure and efficient currency exchange platform.
+
+Most of the current cloud computing power in the market simply involves miners or mines renting their own computing power. In fact, the buyer is not a miner, but a consumer, who is incentivized by potential returns from digital currencies such as Bitcoin, Ether, and BFcoin.  BF BlockNAS is well designed with the hardware and software to support Cloud CPU mining and make full use of surplus network resources.
 
 
 
