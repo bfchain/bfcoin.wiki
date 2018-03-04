@@ -33,7 +33,7 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 `
 <br>
 "difficulty": "0×400", binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.<br>
-**1.3 BFcoin’s Unit of Measurement**
+**1.3 BFcoin’s Unit of Measurement**<br>
 BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
 1 Jiang   = 1012 Feng<br>
 1 Lei       = 1015 Feng<br>
