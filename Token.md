@@ -8,8 +8,9 @@ BFtoken ID uses Public Key Infrastructure (PKI) and X.509 (commonly known as PKI
 <br>
 ## Exchange Rate for BFcoin to BFtoken
 
-Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may apply candy plans and handling fee later. Here, y is for Year, IR(y) is for US Annual Inflation Rate, INT is for Integer Rounding Function. 
-a) y < 2018, f(y) = 0 ;
-b) y >=2018 && y <2022, f(y) = 100;
-c) y >=2022, f(y) = ( 1 + IR(y-1) ) * f(y-1); 
-#BFtoken = INT ( # BFcoin * f(y) );
+Use the following Recursive Function f() for BFcoin and BFtoken exchange, we may apply candy plans and handling fee later. Here, y is for Year, IR(y) is for US Annual Inflation Rate, INT is for Integer Rounding Function. <br>
+>  a) y < 2018,  f(y) = 0 ;<br>
+>  b) y >=2018 && y <2022,  f(y) = 100;<br>
+>  c) y >=2022, f(y) = ( 1 + IR(y-1) )  *  f(y-1);  <br>
+>    #BFtoken = INT ( # BFcoin  *  f(y)  );  
+
