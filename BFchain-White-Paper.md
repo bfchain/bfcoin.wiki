@@ -2,6 +2,27 @@
 ## Background
 Today’s hype surrounding cryptocurrencies and blockchain technologies rivals the dot-com bubble in the 90s. After years of development, their decentralized design, fault tolerance, anti-attack, and anti-collusion encryption have been generally recognized by the public. Ethereum, a version 2.0 blockchain technology, is not just a digital currency but also a blockchain-based platform with many features. It features smart contracts, the Ethereum Virtual Machine (EVM), and its currency, Ether, for peer-to-peer contracts. Ethereum has developed a statically typed, contract-oriented programming language, Solidity, for writing and implementing smart contracts on various blockchain platforms. The smart contract by Ethereum extends blockchain applications because it is a decentralized system that exists among all permitted parties; There’s no need to pay intermediaries, thereby saving time and conflict and demonstrating the ability to create a self-sustaining global node computing ecosystem. Bitcoin and Ethereum are both well designed cryptocurrencies. Bitcoin is computationally intensive and slow, while Ethereum is relatively fast. Based on the contractual mechanism of Ethereum, we created the BF platform (BFchain, BFcoin, BFtoken), an encrypted digital currency ecosystem as a version 3.0 blockchain. BF platforms are more user-friendly to most application scenarios.<BR>
 ![](https://github.com/wengerwu/BFblockchain/blob/master/3.0.0.jpg)
+<br>
+
+
+Table of Contents
+=================
+
+
+   * [background](#Background)
+   * [Design Philosophy](#Design-Philosophy)
+   * [About BF Platform](#About-BF-Platform)
+   * [Technique Specification](#Technique-Specification)
+      * [1. BFcoin](#1.-bfcoin)
+      * [2. BFtoken](#2.-BFtoken)
+      * [3. Exchange Rate for BFcoin to BFtoken](#3.-Exchange-Rate-for-BFcoin-to-BFtoken)
+      * [4 Privacy and Security](#4-Privacy-and-Security)
+      * [5. BFwallet & BlockNAS](#5.-BFwallet-&-BlockNAS)
+      * [6 Solution & Business Focus](#6-Solution-&-Business-Focus)
+      * [7 About BF Team](#7-About-BF-Team)
+      * [8 Summary](#8-Summary)
+      * [9 Referral](#9-Referral)
+<br>
 
 ## Design Philosophy
 1. Decentralized Infrastructure and Neutralized Application layer. We inherit the advantages of Bitcoin and Ethereum by designing BFchain and BFcoin as a globally decentralized distributed application and ledger system. Moreover, we also designed an additional set of distributed LAN ID systems for BFtoken to better capture data and reinforce the use of cryptocurrencies for better real work application support and performance.
