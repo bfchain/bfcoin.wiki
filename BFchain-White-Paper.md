@@ -75,7 +75,7 @@ BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
 <br/>
 For the purpose of focusing on practical application of BFchain, BFcoin has a revised total circulation of 30 billion, of which 40% are for BFchain users for applications, 30% are for original development teams, 10% are for mining activities, and 20% are reserved for incentives, future participation and collaborators who contribute to the program.<br>
 
-![](https://github.com/wengerwu/BFblockchain/blob/master/bfcoin.png)
+![](https://github.com/bfchain/bfcoin/blob/master/bfcoin.png)
 
 ### 2. BFtoken<br>
 **2.1 What's Different?** 
