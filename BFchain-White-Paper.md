@@ -1,4 +1,5 @@
 #  BFchain White Paper <br>An Encrypted Application Oriented Digital Currency Ecosystem
+# (Revised)
 ## Background
 Today’s hype surrounding cryptocurrencies and blockchain technologies rivals the dot-com bubble in the 90s. After years of development, their decentralized design, fault tolerance, anti-attack, and anti-collusion encryption have been generally recognized by the public. Ethereum, a version 2.0 blockchain technology, is not just a digital currency but also a blockchain-based platform with many features. It features smart contracts, the Ethereum Virtual Machine (EVM), and its currency, Ether, for peer-to-peer contracts. Ethereum has developed a statically typed, contract-oriented programming language, Solidity, for writing and implementing smart contracts on various blockchain platforms. The smart contract by Ethereum extends blockchain applications because it is a decentralized system that exists among all permitted parties; There’s no need to pay intermediaries, thereby saving time and conflict and demonstrating the ability to create a self-sustaining global node computing ecosystem. Bitcoin and Ethereum are both well designed cryptocurrencies. Bitcoin is computationally intensive and slow, while Ethereum is relatively fast. Based on the contractual mechanism of Ethereum, we created the BF platform (BFchain, BFcoin, BFtoken), an encrypted digital currency ecosystem as a version 3.0 blockchain. BF platforms are more user-friendly to most application scenarios.<BR>
 ![](https://github.com/wengerwu/BFblockchain/blob/master/3.0.0.jpg)
@@ -72,7 +73,7 @@ BFcoin’s smallest unit is Feng, then Jiang, then Lei ：<br>
 
 **1.4 BFcoin's Distribution**
 <br/>
-BFcoin has a total circulation of 30 billion, of which 30% are for original development teams, 40% are for mining activities, 10% are for incentives, and 20% are reserved for future participation and collaborators who contribute to the program.<br>
+For the purpose of focusing on practical application of BFchain, BFcoin has a revised total circulation of 30 billion, of which 40% are for BFchain users for applications, 30% are for original development teams, 10% are for mining activities, and 20% are reserved for incentives, future participation and collaborators who contribute to the program.<br>
 
 ![](https://github.com/wengerwu/BFblockchain/blob/master/bfcoin.png)
 
